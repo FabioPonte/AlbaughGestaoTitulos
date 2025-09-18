@@ -1,0 +1,2 @@
+Linha 2: Campo 'NF' (331892):  Valor líquido da parcela/ NF incorreto (160.25) - Correto: 16.03; Valor líquido da parcela/ NF incorreto (160.25) - Correto: 16.03; 
+

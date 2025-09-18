@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AddOnRegData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" SlientInstallation="No" SlientUpgrade="No" Partnernmsp="Sps Consultoria" SchemaVersion="3.0" Type="" MultipleVersion="false" OnDemand="" OnPremise="" ExtName="Gestao Titulos LWH" ExtVersion="2022.04.27.02" Contdata="helpdesk@spsconsultoria.com.br" Partner="Sps Consultoria" DBType="Both" ClientType="A">
+  <Validity>
+    <SBOCompatibility>
+      <Version From="9.0" To="9.3" />
+    </SBOCompatibility>
+  </Validity>
+  <Configuration>
+    <Repository>
+      <Properties />
+    </Repository>
+    <Deployment>
+      <Properties />
+    </Deployment>
+    <Assignment>
+      <Properties />
+    </Assignment>
+  </Configuration>
+  <Addons>
+    <Addon Name="" Group="" ForceFlag="" Visible="" AutoAssign="" SelfUpgrd="">
+      <x86 AddonExe="C:\SPS\Source\C#\ALBAUGHAGRO\Addon.AlbaughAgro.BaixaTitulos\bin\x86\Release\Addon.AlbaughAgro.BaixaTitulos.exe" AddonSig="">
+        <Installation>
+          <Files>
+            <File FileName="Addon.AlbaughAgro.BaixaTitulos.exe">
+              <Actions />
+            </File>
+            <File FileName="Addon.AlbaughAgro.BaixaTitulos.exe.config">
+              <Actions />
+            </File>
+            <File FileName="Addon.AlbaughAgro.BaixaTitulos.pdb">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="Sps.CommonTools.dll">
+              <Actions />
+            </File>
+            <File FileName="Sps.CommonTools.pdb">
+              <Actions />
+            </File>
+            <File FileName="img\import.png">
+              <Actions />
+            </File>
+            <File FileName="srf\frmGestaoTitulos.srf">
+              <Actions />
+            </File>
+          </Files>
+        </Installation>
+        <Uninstallation>
+          <Files>
+            <File FileName="Addon.AlbaughAgro.BaixaTitulos.exe">
+              <Actions />
+            </File>
+            <File FileName="Addon.AlbaughAgro.BaixaTitulos.exe.config">
+              <Actions />
+            </File>
+            <File FileName="Addon.AlbaughAgro.BaixaTitulos.pdb">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="RestSharp.dll">
+              <Actions />
+            </File>
+            <File FileName="Sps.CommonTools.dll">
+              <Actions />
+            </File>
+            <File FileName="Sps.CommonTools.pdb">
+              <Actions />
+            </File>
+            <File FileName="img\import.png">
+              <Actions />
+            </File>
+            <File FileName="srf\frmGestaoTitulos.srf">
+              <Actions />
+            </File>
+          </Files>
+        </Uninstallation>
+      </x86>
+      <x64 AddonExe="" AddonSig="">
+        <Installation>
+          <Files />
+        </Installation>
+        <Uninstallation>
+          <Files />
+        </Uninstallation>
+      </x64>
+    </Addon>
+  </Addons>
+  <XApps>
+    <XApp Name="" Path="" FileName="" />
+  </XApps>
+  <UDQs>
+    <UDQ udqname="">
+      <Hana FileName="" />
+    </UDQ>
+  </UDQs>
+</AddOnRegData>

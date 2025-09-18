@@ -1,0 +1,2 @@
+Linha 2: Campo 'NUM DOC SAP' (155031):  Data de vencimento da parcela incorreta (20/04/2022) - Correto: 20/04/22; 
+

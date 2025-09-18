@@ -1,0 +1,14 @@
+Linha 2: Campo 'CARDCODE' (C9898798): PN inexistente 
+
+Linha 4: Campo 'NF' (331891999): Erro em dados da NF:  
+
+Linha 5: Campo 'NF' (331891): Erro em dados da NF:  
+
+Linha 6: Campo 'NF' (331891): Erro em dados da NF:  Valor da NF incorreto (500) - Correto: 152.24; 
+
+Linha 7: Campo 'NUM DOC SAP' (155031): Erro no Nº de Doc SAP:  Nº doc não encontrado;  
+
+Linha 8: Campo 'NF' (331891): Erro em dados da NF:  Valor da NF incorreto (500) - Correto: 152.24; 
+
+Linha 9: Campo 'NUM DOC SAP' (155031): Erro no Nº de Doc SAP:  Nº doc não encontrado;  Nº doc não encontrado;  
+

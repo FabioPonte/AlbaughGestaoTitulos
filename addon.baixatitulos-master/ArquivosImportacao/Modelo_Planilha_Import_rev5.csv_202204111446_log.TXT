@@ -1,0 +1,14 @@
+Linha 2: Campo 'CARDCODE' (C9898798): PN inexistente 
+
+Linha 3: Campo 'NUM DOC SAP' (155031999):  Documento não encontrado;  
+
+Linha 4: Campo 'NF' (331891999):  NF não encontrada; 
+
+Linha 5: Campo 'NF' (331891):  NF não encontrada; 
+
+Linha 6: Campo 'NF' (331891):  Valor da NF incorreto (500) - Correto: 152.24; 
+
+Linha 8: Campo 'NF' (331891):  NF não encontrada; 
+
+Linha 9: Campo 'NUM DOC SAP' (155031):  Documento já importado;  
+

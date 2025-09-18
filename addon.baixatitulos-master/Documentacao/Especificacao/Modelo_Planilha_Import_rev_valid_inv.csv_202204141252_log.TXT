@@ -1,0 +1,8 @@
+Linha 3: Campo 'CARDCODE' (C000001999): PN inexistente 
+
+Linha 4: Campo 'NF' (331892):  NF (331892) ou Doc SAP (128612999) não encontrado; 
+
+Linha 5: Campo 'NF' (331892999):  NF (331892999) ou Doc SAP (128612) não encontrado; 
+
+Linha 6: Campo 'NF' (331892):  Valor da NF incorreto (999.25) - Correto: 160.25; 
+

@@ -1,0 +1,2 @@
+Linha 2: Campo 'NF' (331892):  NF não encontrada; 
+
